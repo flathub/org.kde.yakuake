@@ -32,8 +32,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/konsole-26.08.3.tar.xz",
-                    "sha256": "3189d1d048300fbe0628eab001b8ea11bfd6fe4fb6c0bbabc7c5aa0461dad430",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/konsole-26.12.0.tar.xz",
+                    "sha256": "91713d56582b28da2545a12498791a40e53ffa1387945e2f23ace7b99ec3e3aa",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -69,8 +69,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/yakuake-26.08.3.tar.xz",
-                    "sha256": "16e0ef03e8484b2841b6162509b3a0002c9bd2cdb86b9c4973e46b11c1aec44d",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/yakuake-26.12.0.tar.xz",
+                    "sha256": "e55fc56248e1c0cc86d66a4bc19028bb3561294aca0f4bcbb0dc61924688e157",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
